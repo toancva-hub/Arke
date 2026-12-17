@@ -35,6 +35,8 @@ pub(crate) fn locale_for(system: &str) -> &'static str {
         "ko"
     } else if is_language(&lower, "th") {
         "th"
+    } else if is_language(&lower, "vi") {
+        "vi"
     } else {
         "en"
     }
